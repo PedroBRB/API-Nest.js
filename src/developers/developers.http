@@ -1,0 +1,31 @@
+### list developers
+
+GET http://localhost:3000/developers
+
+### get developer 
+
+GET http://localhost:3000/developers/dev_LVC-9dEEWB0g30WIZV-AC
+
+### create developer
+
+POST http://localhost:3000/developers
+Content-Type: application/json
+
+{
+    "name": "Pedro Borba",
+    "email": "pedroborbacontato@gmail.com",
+    "dateOfBirth": "2002-04-11"
+}
+
+### update developer
+
+PATCH http://localhost:3000/developers/dev_LVC-9dEEWB0g30WIZV-AC
+Content-Type: application/json
+
+{
+    "email": "test@gmail.com"
+}
+
+### delete developer
+
+DELETE http://localhost:3000/developers/dev_LVC-9dEEWB0g30WIZV-AC
